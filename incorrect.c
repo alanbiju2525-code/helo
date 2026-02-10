@@ -4,6 +4,7 @@ int main{
     printf("Enter a number :");
     scanf("%d",a);
     printf("Number = %d",&a)
+printf("hii");
 
     
 }
